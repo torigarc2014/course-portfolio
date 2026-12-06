@@ -4,125 +4,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Victoria Garcia | Personal Portfolio</title>
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- CSS Stylesheet -->
-    <link rel="stylesheet" href="style.css">
+    <title>Player One | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
-
 <body>
 
-    <!-- HEADER AND NAVIGATION -->
-    <header>
-        <h1>Victoria Garcia</h1>
+<header>
+    <a href="index.html" class="logo">PLAYER<span>_ONE</span></a>
 
-        <nav>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="mixmind.html">MixMind</a>
+        <a href="gaming.html">Gaming</a>
+        <a href="music.html">Music</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
 
-    <!-- MAIN CONTENT -->
-    <main>
+<main class="hero">
+    <div class="hero-content">
+        <p class="neon-green">WELCOME TO MY PORTFOLIO // PLAYER 001</p>
 
-        <!-- ABOUT SECTION -->
-        <section id="about" class="about">
-            <h2>About Me</h2>
+        <h1>WELCOME TO<br>
+            <span class="pink">MY WORLD</span>
+        </h1>
 
-            <p>
-                Hello! My name is Victoria Garcia. I am an IT student
-                interested in technology, software development, and
-                creative design. I enjoy learning new skills and finding
-                ways to use technology to solve everyday problems.
-                Outside of school, I enjoy playing video games,
-                listening to music, and attending music festivals.
-                My goal is to continue developing my technical and
-                creative skills while building projects that are
-                useful and enjoyable for others.
-            </p>
+        <h2>GAMER. MUSIC LOVER. CREATIVE THINKER.</h2>
 
-            <a href="#projects" class="button">Explore My Work</a>
-        </section>
+        <p>
+            Welcome to my digital space! I'm passionate about
+            technology, gaming, music, and creative design.
+            Explore my projects, gaming interests, and the things
+            that inspire me.
+        </p>
 
-        <!-- SKILLS AND INTERESTS SECTION -->
-        <section id="skills" class="skills">
-            <h2>Skills & Interests</h2>
+        <div class="buttons">
+            <a href="about.html" class="btn">EXPLORE MY WORLD</a>
+            <a href="mixmind.html" class="btn secondary">VIEW MIXMIND</a>
+        </div>
+    </div>
 
-            <div class="card-container">
+    <div class="hero-box">
+        <div class="crosshair">✛</div>
+        <h2>PLAYER ONE</h2>
+        <p class="neon-blue">SYSTEM ONLINE</p>
+        <h1 class="purple">✦</h1>
+        <p>PRESS START</p>
+    </div>
+</main>
 
-                <div class="card">
-                    <h3>Technology</h3>
-                    <p>Learning HTML, CSS, software development, and computer technology.</p>
-                </div>
+<section class="section">
+    <h2>SELECT YOUR DESTINATION</h2>
 
-                <div class="card">
-                    <h3>Gaming</h3>
-                    <p>Enjoy playing video games and exploring new gaming experiences.</p>
-                </div>
+    <div class="cards">
 
-                <div class="card">
-                    <h3>Music</h3>
-                    <p>Interested in EDM, house music, DJ playlists, and music festivals.</p>
-                </div>
+        <a href="about.html" class="card green-border">
+            <h3>01 / ABOUT ME</h3>
+            <p>Get to know me and my interests.</p>
+            <span>ENTER PAGE →</span>
+        </a>
 
-                <div class="card">
-                    <h3>Creative Design</h3>
-                    <p>Enjoy creating websites, experimenting with colors, and designing interfaces.</p>
-                </div>
+        <a href="mixmind.html" class="card purple-border">
+            <h3>02 / MIXMIND</h3>
+            <p>Explore my AI music organization project.</p>
+            <span>ENTER PAGE →</span>
+        </a>
 
-            </div>
-        </section>
+        <a href="gaming.html" class="card pink-border">
+            <h3>03 / GAMING</h3>
+            <p>Call of Duty, ARC Raiders, and more.</p>
+            <span>ENTER PAGE →</span>
+        </a>
 
-        <!-- PROJECTS SECTION -->
-        <section id="projects" class="projects">
-            <h2>My Projects</h2>
+        <a href="music.html" class="card blue-border">
+            <h3>04 / MUSIC</h3>
+            <p>My love for EDM, house, and discovering music.</p>
+            <span>ENTER PAGE →</span>
+        </a>
 
-            <div class="card-container">
+    </div>
+</section>
 
-                <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600" alt="Music and DJ equipment">
-                    <h3>MixMind</h3>
-                    <p>An AI music library organizer designed to help DJs organize, search, and discover music.</p>
-                    <a href="https://torigarc2014.github.io/MIXMIND/" target="_blank">View Project</a>
-                </div>
-
-                <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600" alt="Video game controller">
-                    <h3>Gaming Interests</h3>
-                    <p>A collection of my interests in gaming, technology, and the gaming community.</p>
-                    <a href="#contact">Learn More</a>
-                </div>
-
-                <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Computer and coding workspace">
-                    <h3>Web Development</h3>
-                    <p>Learning to build websites using HTML, CSS, and creative design techniques.</p>
-                    <a href="#contact">Learn More</a>
-                </div>
-
-            </div>
-        </section>
-
-    </main>
-
-    <!-- FOOTER AND CONTACT -->
-    <footer id="contact">
-        <h2>Contact Me</h2>
-        <p>Thanks for visiting my personal portfolio!</p>
-
-        <a href="mailto:your-email@ttu.edu">Email Me</a>
-
-        <p class="location">Based in Texas</p>
-
-        <p class="copyright">© 2026 Victoria Garcia | Personal Portfolio</p>
-    </footer>
+<footer>
+    <p>© 2026 PLAYER ONE | DESIGNED WITH CREATIVITY</p>
+</footer>
 
 </body>
 </html>
