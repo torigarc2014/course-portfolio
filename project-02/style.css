@@ -138,6 +138,256 @@ footer {
     color: #b8b5ce;
     border-top: 1px solid #a66bff;
 }
+/* COLOR PALETTE */
+:root {
+    --purple: #6A0DAD;
+    --dark-purple: #24103F;
+    --lavender: #C8A2FF;
+    --green: #39FF88;
+    --pink: #FF69B4;
+    --white: #FFFFFF;
+    --background: #10091F;
+}
+
+/* GENERAL PAGE STYLE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background: var(--dark-purple);
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 2px solid var(--lavender);
+    box-shadow: 0 0 15px var(--purple);
+}
+
+/* MIXMIND LOGO */
+
+.logo {
+    color: var(--green);
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 0 12px var(--green);
+}
+
+/* NAVIGATION */
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--pink);
+    text-shadow: 0 0 12px var(--pink);
+}
+
+/* HERO SECTION */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(
+        135deg,
+        #24103F,
+        #3D176B,
+        #10091F
+    );
+}
+
+.hero h1 {
+    color: var(--lavender);
+    font-size: 48px;
+    text-shadow: 0 0 15px var(--lavender);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 15px auto;
+    color: var(--white);
+}
+
+/* PAGE CONTENT */
+
+.content {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 35px;
+    background: #24103F;
+    border: 1px solid var(--lavender);
+    border-radius: 12px;
+    box-shadow: 0 0 20px var(--purple);
+}
+
+.content h1 {
+    color: var(--pink);
+    text-shadow: 0 0 12px var(--pink);
+    margin-bottom: 25px;
+}
+
+.content h2 {
+    color: var(--green);
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.content p {
+    margin-bottom: 18px;
+    color: var(--white);
+}
+
+/* MUSIC ORGANIZER CARDS */
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.card {
+    flex: 1 1 250px;
+    padding: 25px;
+    background: #35165A;
+    border: 1px solid var(--lavender);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card h3 {
+    color: var(--pink);
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 20px var(--green);
+    border-color: var(--green);
+}
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 15px 8px 5px 0;
+    background: var(--purple);
+    color: var(--white);
+    border: 2px solid var(--pink);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: var(--green);
+    color: var(--dark-purple);
+    border-color: var(--green);
+    box-shadow: 0 0 20px var(--green);
+    transform: translateY(-4px);
+}
+
+/* INPUT FIELDS */
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: var(--dark-purple);
+    color: var(--white);
+    border: 1px solid var(--lavender);
+    border-radius: 6px;
+}
+
+input:focus,
+textarea:focus,
+select:focus 
+{
+    outline: none;
+    border-color: var(--green);
+    box-shadow: 0 0 10px var(--green);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--lavender);
+    border-top: 1px solid var(--purple);
+    margin-top: 50px;
+}
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .content {
+        margin: 30px 15px;
+        padding: 22px;
+    }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 480px) {
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .button {
+        padding: 10px 16px;
+    }
+}
 
 /* TABLET */
 
