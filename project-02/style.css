@@ -164,6 +164,158 @@ body {
     line-height: 1.7;
 }
 
+/* MIXMIND STYLE CSS */
+
+/* Color Theme */
+
+:root {
+    --purple: #6A0DAD;
+    --dark-purple: #24103F;
+    --green: #39B86A;
+    --gray: #808080;
+    --light-gray: #E5E5E5;
+    --white: #FFFFFF;
+}
+
+/* General Page Style */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--dark-purple);
+    color: var(--white);
+}
+
+/* Header */
+
+header {
+    background-color: var(--purple);
+    padding: 20px;
+    text-align: center;
+}
+
+/* Logo */
+
+.logo {
+    color: var(--green);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Navigation */
+
+nav {
+    background-color: var(--dark-purple);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+/* Main Section */
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    color: var(--green);
+    font-size: 40px;
+}
+
+.hero p {
+    color: var(--light-gray);
+    font-size: 18px;
+}
+
+/* Content Sections */
+
+.content {
+    padding: 30px;
+    background-color: var(--white);
+    color: var(--dark-purple);
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* Cards */
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: var(--light-gray);
+    color: var(--dark-purple);
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    border: 2px solid var(--purple);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: var(--green);
+    color: var(--white);
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: var(--purple);
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--purple);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile Screen */
+
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+
 /* TABLET RESPONSIVE DESIGN */
 
 @media (max-width: 768px) {
