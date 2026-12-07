@@ -1,0 +1,269 @@
+/* =================================
+   NEON RETRO PORTFOLIO
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #39ff14;
+    --pink: #ff00cc;
+    --blue: #00ccff;
+    --purple: #a020f0;
+    --white: #ffffff;
+    --dark: #090914;
+    --card: #151528;
+}
+
+body {
+    background-color: var(--dark);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background: #101020;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 2px solid var(--pink);
+}
+
+.logo {
+    color: var(--green);
+    text-shadow: 0 0 12px var(--green);
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--pink);
+    text-shadow: 0 0 10px var(--pink);
+}
+
+/* HERO */
+
+.hero,
+.mixmind-hero {
+    text-align: center;
+    padding: 100px 10%;
+    background:
+        radial-gradient(circle, #25204a, #090914 70%);
+}
+
+.hero h2,
+.mixmind-hero h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: var(--blue);
+    text-shadow: 0 0 15px var(--blue);
+    margin: 15px 0;
+}
+
+.hero h3 {
+    color: var(--pink);
+    margin-bottom: 20px;
+}
+
+.hero p,
+.mixmind-hero p {
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+.tagline {
+    color: var(--green);
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+
+.button,
+button {
+    display: inline-block;
+    background: var(--purple);
+    color: white;
+    padding: 13px 25px;
+    border: 2px solid var(--pink);
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.button:hover,
+button:hover {
+    background: var(--pink);
+    box-shadow: 0 0 20px var(--pink);
+    transform: translateY(-3px);
+}
+
+/* CONTENT */
+
+.content {
+    width: 85%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+.card,
+.mix-card {
+    background: var(--card);
+    border: 1px solid var(--purple);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 12px #a020f033;
+}
+
+.card h2,
+.card h3,
+.mix-card h2 {
+    color: var(--green);
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px #39ff1466;
+}
+
+.card p,
+.mix-card p {
+    margin-bottom: 15px;
+}
+
+/* HOME CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 50px 8%;
+}
+
+.cards .card {
+    flex: 1 1 250px;
+    max-width: 350px;
+    transition: 0.3s;
+}
+
+.cards .card:hover {
+    border-color: var(--blue);
+    box-shadow: 0 0 20px var(--blue);
+    transform: translateY(-8px);
+}
+
+.cards a {
+    color: var(--pink);
+    text-decoration: none;
+}
+
+/* CONTACT */
+
+.contact-section {
+    max-width: 700px;
+    width: 90%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: var(--blue);
+    font-size: 2.5rem;
+    text-shadow: 0 0 12px var(--blue);
+}
+
+form {
+    background: var(--card);
+    border: 1px solid var(--purple);
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    color: var(--green);
+    margin-top: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    background: #090914;
+    border: 1px solid var(--blue);
+    border-radius: 6px;
+    color: white;
+    font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--pink);
+    box-shadow: 0 0 10px var(--pink);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.contact-note {
+    margin-top: 25px;
+    color: #cccccc;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #101020;
+    border-top: 2px solid var(--purple);
+    color: #cccccc;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero,
+    .mixmind-hero {
+        padding: 65px 7%;
+    }
+
+    .content {
+        width: 92%;
+    }
+}
